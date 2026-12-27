@@ -1,0 +1,11 @@
+schema = 1
+id = "com.hihusky.OpenDesignGo"
+runtime_id = "opendesign-go"
+kind = "provider"
+version = "0.0.1"
+target = "linux-x86_64"
+digest = "6d93b54725179fadfb32f94be937d29fc2a5d91cc56a2b955f9ff777bf88d4f2"
+
+[files]
+"provider.toml" = "674d02b9f57193fc0fbaa426c77b21691faef84c4ee1a1a1ad9dca084f2eaefb"
+"plugin.wasm" = "fc91e8b40022a20be157136d64a88c4b62c379294583a7d242abcafc8097825c"
